@@ -8,20 +8,18 @@ An interactive **Microsoft Power BI** project exploring a supplied Indian Armed 
 
 ### Overall overview
 
-![Indian Armed Forces Analytics - Overview](![Overview](./indian%20military%20overview%20dashboard.png))
+![Indian Armed Forces Analytics - Overview]![Overview](./indian%20military%20overview%20dashboard.png)
 
 ### Service-wise dashboards
 
 | Indian Army 
-|---|---|
-| ![Indian Army dashboard](![Indian Army](./indian%20army%20dashboard.png))
+| ![Indian Army dashboard](./indian%20army%20dashboard.png)
 
 | Indian Navy |
-| ![Indian Navy dashboard](![Indian Navy](./indian%20navy%20dashboard.png)) |
+| ![Indian Navy dashboard](./indian%20navy%20dashboard.png) 
 
 |Indian Air Force
-
-![Indian Air Force dashboard](![Indian Air Force](./indian%20airforce%20dashboard.png))
+![Indian Air Force dashboard](./indian%20airforce%20dashboard.png)
 
 ## Project Highlights
 
