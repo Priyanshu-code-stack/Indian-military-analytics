@@ -8,16 +8,16 @@ An interactive **Microsoft Power BI** project featuring an overall analytics das
 ## Dashboard Previews
 
 ### Overall Overview
-[Indian Armed Forces Overview](./indian%20military%20overview%20dashboard.png)
+[Indian Armed Forces Overview](![Overview](./indian%20military%20overview%20dashboard.png))
 
 ### Service-wise Dashboards
 
 ### Indian Army 
 |---|---|
-| ![Indian Army](./indian%20army%20dashboard.png)
+| [Indian Army](./indian%20army%20dashboard.png)
 
 ### Indian Navy |
-| [Indian Navy](./indian%20navy%20dashboard.png) |
+![Indian Navy](./indian%20navy%20dashboard.png)
 
 ### Indian Air Force
 [Indian Air Force](./indian%20airforce%20dashboard.png)
